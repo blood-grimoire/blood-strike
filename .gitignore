@@ -1,2 +1,5 @@
 .blood/
+blood_strike
+*.so
+out/
 __pycache__/

@@ -1,0 +1,6 @@
+Package {
+    name: "blood-strike"
+    version: "0.1.0"
+    entry: "blood_strike.main"
+    ffi: Ffi { symbols: ["strike_fold", "strike_mix"] }
+}
