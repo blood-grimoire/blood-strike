@@ -1,0 +1,52 @@
+{
+  "$schema": "https://raw.githubusercontent.com/hashgraph-online/awesome-blood/main/schema/blood-resource-v1.0.0.schema.json",
+  "specVersion": "1.0.0",
+  "name": "blood-strike",
+  "version": "0.1.0",
+  "kind": "package",
+  "summary": "The core kernel: fold + mix as Blood functions, a C ABI library, and a one-pass stream CLI.",
+  "url": "https://github.com/blood-grimoire/blood-strike",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/blood-grimoire/blood-strike"
+  },
+  "license": "MIT",
+  "platforms": [
+    "linux"
+  ],
+  "maturity": "alpha",
+  "topics": [
+    "blood",
+    "capability-jailed",
+    "agent-tools",
+    "pure-kernel"
+  ],
+  "maintainers": [
+    {
+      "github": "terramike",
+      "name": "Blood Grimoire"
+    }
+  ],
+  "safety": {
+    "notes": [
+      "Blood is an early pre-alpha language. This entry is a laboratory artifact, not a security certification.",
+      "Declared capabilities in Blood source: none (pure computation). The spell holds no keys, signs nothing, and moves no money."
+    ]
+  },
+  "blood": {
+    "minVersion": "0.0.23",
+    "testedVersions": [
+      "0.0.23"
+    ],
+    "notes": "Built and tested against Blood 0.0.23 with an independent Python cross-check."
+  },
+  "usage": {
+    "summary": "Build with the Blood toolchain, then drive the tool over standard input and output per the repo README and SPELL.md.",
+    "commands": [
+      {
+        "label": "Build",
+        "command": "blood build"
+      }
+    ]
+  }
+}
