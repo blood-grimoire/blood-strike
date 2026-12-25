@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" alt="Blood Strike" width="280"></p>
+
 # Blood Strike
 
 **Status:** PROPOSED — named and mapped
